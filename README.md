@@ -1,3 +1,4 @@
 # cpp-adaptive-matrix-multiplication
 A matrix multiplication program written in C++ that uses either serial or parallel computation based on the size of the two matrices to reduce execution time.
+
 When a user runs this program, they will be asked to enter the value that the size of the two matrices will be. Afterwards, the selected method of computation will be displayed. If the number is less than 100, serial computation will be selected and the two matrices that are being multiplied will be displayed along with the matrix product. If the number is greater than or equal to 100, the user will be asked to enter the number of threads that will be used to multiply the matrices. Afterwards, the two matrices that are being multiplied will be displayed along with the matrix product. Both methods of computation will display the execution time in seconds, milliseconds, and microseconds after multiplying the two matrices.
